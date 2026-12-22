@@ -63,7 +63,7 @@ Image=docker.io/n8nio/n8n:3.6.8
 HostName=n8n
 
 # Expose a container port to the host for local access.
-# PublishPort=5678:5678
+PublishPort=5678:5678
 
 # ------ STORAGE ------
 # Persist data on the host so it survives container recreation.
